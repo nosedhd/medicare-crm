@@ -177,10 +177,8 @@ npm run db:seed
 ## Uso de Inteligencia Artificial
 
 1. **Generación de código** — Google Antigravity con protocolo de 6 fases
-2. **Generación de interfaces** — prompts estructurados para UI/UX
-3. **Chatbot inteligente** — n8n + GPT con memoria conversacional
-4. **Automatización** — workflow n8n para procesamiento de mensajes
-5. **Generación de SPECs** — Claude AI para redacción técnica
+2. **Chatbot inteligente** — n8n + GPT con memoria conversacional
+3. **Automatización** — workflow n8n para procesamiento de mensajes
 
 ---
 
