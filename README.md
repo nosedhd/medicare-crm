@@ -179,6 +179,7 @@ npm run db:seed
 1. **Generación de código** — Google Antigravity con protocolo de 6 fases
 2. **Chatbot inteligente** — n8n + GPT con memoria conversacional
 3. **Automatización** — workflow n8n para procesamiento de mensajes
+4. **Generación de SPECs** — Claude AI para redacción técnica
 
 ---
 
